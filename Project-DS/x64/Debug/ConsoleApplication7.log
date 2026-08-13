@@ -1,0 +1,40 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (ConsoleApplication7.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  ProjectDS.cpp
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(164,29): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(264,22): warning C4244: '=': conversion from 'wint_t' to 'char', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(301,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(335,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(361,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(397,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(459,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(483,40): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(521,22): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsString.h(525,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsMyQueueLine.h(81,24): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\clsMyQueueLine.h(151,23): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ProjectDS.cpp')
+  
+  LINK : C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\x64\Debug\ProjectDS.exe not found or not built by the last incremental link; performing full link
+  ConsoleApplication7.vcxproj -> C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\x64\Debug\ProjectDS.exe

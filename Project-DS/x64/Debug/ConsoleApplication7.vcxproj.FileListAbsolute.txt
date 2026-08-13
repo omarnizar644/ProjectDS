@@ -1,0 +1,3 @@
+C:\Users\lenovo\source\repos\ConsoleApplication7\x64\Debug\ConsoleApplication7.exe
+C:\Users\lenovo\Desktop\Project-DS\x64\Debug\ProjectDS.exe
+C:\Users\lenovo\Downloads\Projectes-Data-Structure-main\Projectes-Data-Structure-main\Project-DS\x64\Debug\ProjectDS.exe
